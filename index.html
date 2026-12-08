@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>과학 여권</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#2f80ed">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript><p style="padding:24px;font-size:18px">이 게임은 자바스크립트가 켜져 있어야 해요.</p></noscript>
+
+  <!-- 로딩 순서: namespace → content → core → render → screens → main -->
+  <script src="js/core/namespace.js"></script>
+
+  <script src="content/south-america.js"></script>
+  <script src="content/north-america.js"></script>
+  <script src="content/spelling.js"></script>
+  <script src="content/math.js"></script>
+  <script src="content/map-south-america.js"></script>
+  <script src="content/map-north-america.js"></script>
+
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/state.js"></script>
+  <script src="js/core/router.js"></script>
+  <script src="js/core/content.js"></script>
+  <script src="js/core/rng.js"></script>
+
+  <script src="js/systems/economy.js"></script>
+  <script src="js/systems/progress.js"></script>
+  <script src="js/systems/mathq.js"></script>
+  <script src="js/systems/quiz.js"></script>
+  <script src="js/systems/audio.js"></script>
+
+  <script src="js/render/ui.js"></script>
+  <script src="js/render/avatar.js"></script>
+  <script src="js/render/items.js"></script>
+  <script src="js/render/map.js"></script>
+
+  <script src="js/screens/title.js"></script>
+  <script src="js/screens/profiles.js"></script>
+  <script src="js/screens/creator.js"></script>
+  <script src="js/screens/passportIssue.js"></script>
+  <script src="js/screens/city.js"></script>
+  <script src="js/screens/airport.js"></script>
+  <script src="js/screens/quiz.js"></script>
+  <script src="js/screens/restaurant.js"></script>
+  <script src="js/screens/landmark.js"></script>
+  <script src="js/screens/event.js"></script>
+  <script src="js/screens/shop.js"></script>
+  <script src="js/screens/partTime.js"></script>
+  <script src="js/screens/job.js"></script>
+  <script src="js/screens/bank.js"></script>
+  <script src="js/screens/discount.js"></script>
+  <script src="js/screens/bag.js"></script>
+  <script src="js/screens/dex.js"></script>
+  <script src="js/screens/passport.js"></script>
+  <script src="js/screens/album.js"></script>
+  <script src="js/screens/chapterDone.js"></script>
+  <script src="js/screens/settings.js"></script>
+  <script src="js/screens/map.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
